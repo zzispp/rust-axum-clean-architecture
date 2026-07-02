@@ -1,0 +1,21 @@
+[server]
+host = "127.0.0.1"
+port = 8080
+
+[logging]
+level = "info"
+
+[logging.file]
+enabled = false
+directory = "logs"
+prefix = "app.log"
+
+[database]
+url = "postgresql://postgres:1234@127.0.0.1:5432/postgres"
+
+[http]
+request_timeout_ms = 30000
+compression_enabled = true
+
+[http.cors]
+allow_origin_any = true
